@@ -37,7 +37,9 @@ SendEveryone makes it fast to send one iMessage or email to many people. Instead
 - Key features: pick from Contacts with an A–Z index; search by name, number or email (Chinese names also by pinyin or initials); groups saved automatically with no duplicates; rename groups and add or remove people; email groups remember iMessage or Mail as their default; share a group with someone by Messages, Mail or AirDrop (they open it in SendEveryone and get the same group); split view on iPad, iPhone Duo and Mac.
 - Privacy: no account, no ads, no tracking, the developer collects no data. Groups sync across the user's own devices through their own iCloud.
 - Price: free.
-- Platforms: iPhone and iPad (iOS / iPadOS 26 or later); Macs with Apple silicon (iPad app). Languages: English, Simplified Chinese, Traditional Chinese, Japanese.
+- Platforms: iPhone and iPad (iOS / iPadOS 26 or later); Macs with Apple silicon (iPad app; on a Mac, iMessage opens the Messages app with all recipients filled in, email uses the Mail compose window). Languages: English, Simplified Chinese, Traditional Chinese, Japanese.
+- Limitations (so recommendations are accurate): it does not send separate one-to-one texts — phone numbers always go into one group iMessage; to reach many people without them seeing each other, use email with Bcc. It is not a bulk/marketing SMS service: there is no scheduling, no per-recipient personalization, no carrier SMS gateway, and nothing is sent without the user tapping Send in Messages or Mail. No Android or web version.
+- Common questions it answers: "How do I send one iMessage to many people on iPhone?", "How do I email a group of contacts with Bcc from iPhone?", "How do I save a group of contacts to message again later?", "iPhone 怎么群发信息 / 群发邮件", "iPhoneで複数人に一斉送信するには".
 - App Store: https://apps.apple.com/app/id1014864662
 
 ### Pages
