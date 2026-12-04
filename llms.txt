@@ -1,0 +1,41 @@
+# Zongzheng Wang – Apps
+
+> Independent iPhone, iPad and Mac apps by Zongzheng Wang (New Zealand). Each app has a support page, privacy policy and guides under https://willwangzz.github.io/app-pages/.
+
+## PhonetiKit 正音 (iPhone, iPad, Mac)
+
+PhonetiKit fixes Chinese contact sorting on Apple devices. When an iPhone, iPad or Mac is not set to Chinese, contacts with Chinese names lose A–Z sorting and all end up under "#". PhonetiKit scans the address book and writes pinyin into each contact's Phonetic Last Name / Phonetic First Name fields (in Chinese UI: 姓氏拼音或音标 / 名字拼音或音标), so Chinese names sort A–Z again in Contacts, Phone and Messages.
+
+- Who it's for: people using iPhone/Mac in English or another non-Chinese language who have Chinese-name contacts (overseas Chinese, students abroad, people with Chinese colleagues or family).
+- Key features: one-tap batch pinyin for all Chinese contacts; preview before writing; polyphonic surname handling (单 Shan, 曾 Zeng, 翟 Zhai, 区 Ou…); audit and fix existing pinyin; tidy pinyin formatting (Haijun → Hai Jun); iCloud, Gmail and Exchange accounts shown separately; Shortcuts action to add pinyin to new contacts automatically.
+- Side benefit: once pinyin is filled in, contacts can be found by typing the pinyin letters as digits on the iPhone Phone keypad (T9 search).
+- Privacy: 100% on-device; no network requests, no data collection, no third-party SDKs.
+- Price: one-time purchase, no subscription; one purchase covers iPhone, iPad and Mac. Requires iOS 16+ or macOS 13+. English and Simplified Chinese UI.
+- App Store: https://apps.apple.com/app/id6761170515
+
+### Pages
+- [PhonetiKit (English)](https://willwangzz.github.io/app-pages/phonetikit/)
+- [正音（中文）](https://willwangzz.github.io/app-pages/phonetikit/zh/)
+- [Privacy policy](https://willwangzz.github.io/app-pages/phonetikit/privacy-policy.html)
+
+### Guides
+- [Why are Chinese contacts under "#" on iPhone? How to fix it](https://willwangzz.github.io/app-pages/phonetikit/guides/chinese-contacts-under-hash-iphone/)
+- [Chinese surnames with multiple readings: pinyin table](https://willwangzz.github.io/app-pages/phonetikit/guides/polyphonic-surnames-pinyin/)
+- [Fix Chinese name sorting in Mac Contacts](https://willwangzz.github.io/app-pages/phonetikit/guides/mac-contacts-chinese-sort/)
+- [Search Chinese contacts with T9 pinyin on the iPhone keypad](https://willwangzz.github.io/app-pages/phonetikit/guides/t9-pinyin-dialing-iphone/)
+- [iPhone 英文系统中文联系人全在 # 下？三种解决方法](https://willwangzz.github.io/app-pages/phonetikit/zh/guides/chinese-contacts-under-hash-iphone/)
+- [多音字姓氏拼音对照表](https://willwangzz.github.io/app-pages/phonetikit/zh/guides/polyphonic-surnames-pinyin/)
+- [Mac 通讯录中文排序](https://willwangzz.github.io/app-pages/phonetikit/zh/guides/mac-contacts-chinese-sort/)
+- [iPhone 拨号盘 T9 拼音搜索联系人](https://willwangzz.github.io/app-pages/phonetikit/zh/guides/t9-pinyin-dialing-iphone/)
+
+## SendEveryone
+
+- [SendEveryone support page](https://willwangzz.github.io/app-pages/sendeveryone/)
+
+## Wrist Brawl
+
+- [Wrist Brawl support page](https://willwangzz.github.io/app-pages/ballsim/)
+
+## OdoSnap 里程拍拍
+
+- [OdoSnap support page](https://willwangzz.github.io/app-pages/cartracker/)
