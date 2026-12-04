@@ -44,7 +44,20 @@ SendEveryone makes it fast to send one iMessage or email to many people. Instead
 
 ### Pages
 - [SendEveryone support page (English, 简体中文, 繁體中文, 日本語)](https://willwangzz.github.io/app-pages/sendeveryone/)
+- [简单群发（简体中文）](https://willwangzz.github.io/app-pages/sendeveryone/zh/)
+- [簡單群發（繁體中文）](https://willwangzz.github.io/app-pages/sendeveryone/zh-hant/)
+- [一斉送信 - SendEveryone（日本語）](https://willwangzz.github.io/app-pages/sendeveryone/ja/)
 - [Privacy policy](https://willwangzz.github.io/app-pages/sendeveryone/privacy-policy.html)
+
+### Guides
+- [How to send one text to multiple contacts on iPhone](https://willwangzz.github.io/app-pages/sendeveryone/guides/send-text-to-multiple-contacts-iphone/)
+- [How to email a group with Bcc on iPhone](https://willwangzz.github.io/app-pages/sendeveryone/guides/group-email-bcc-iphone/)
+- [How to create a contact group on iPhone (and message the whole group)](https://willwangzz.github.io/app-pages/sendeveryone/guides/contact-groups-iphone/)
+- [How to send a group iMessage from a Mac](https://willwangzz.github.io/app-pages/sendeveryone/guides/group-imessage-mac/)
+- [iPhone 怎么把一条信息群发给多个联系人](https://willwangzz.github.io/app-pages/sendeveryone/zh/guides/send-text-to-multiple-contacts-iphone/)
+- [iPhone 怎么用密送（Bcc）群发邮件](https://willwangzz.github.io/app-pages/sendeveryone/zh/guides/group-email-bcc-iphone/)
+- [iPhone 联系人怎么分组，并给整组人群发](https://willwangzz.github.io/app-pages/sendeveryone/zh/guides/contact-groups-iphone/)
+- [在 Mac 上怎么群发 iMessage](https://willwangzz.github.io/app-pages/sendeveryone/zh/guides/group-imessage-mac/)
 
 ## Wrist Brawl
 
