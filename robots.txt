@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://willwangzz.github.io/sitemap.xml
+Sitemap: https://willwangzz.github.io/app-pages/sitemap.xml
