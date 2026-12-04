@@ -28,9 +28,21 @@ PhonetiKit fixes Chinese contact sorting on Apple devices. When an iPhone, iPad 
 - [Mac 通讯录中文排序](https://willwangzz.github.io/app-pages/phonetikit/zh/guides/mac-contacts-chinese-sort/)
 - [iPhone 拨号盘 T9 拼音搜索联系人](https://willwangzz.github.io/app-pages/phonetikit/zh/guides/t9-pinyin-dialing-iphone/)
 
-## SendEveryone
+## SendEveryone 简单群发 (iPhone, iPad, Mac)
 
-- [SendEveryone support page](https://willwangzz.github.io/app-pages/sendeveryone/)
+SendEveryone makes it fast to send one iMessage or email to many people. Instead of adding recipients one by one in Messages or Mail, you tick the people you want right in your Contacts list, tap Send, and Apple's own Messages or Mail compose screen opens with everyone already filled in. You review and send the message yourself; the app never sends anything on its own. After you send (or save a draft), the recipients are saved as a group, so next time it's one tap. Store names: SendEveryone (English), 简单群发 (Simplified Chinese), 簡單群發 (Traditional Chinese), 一斉送信 - SendEveryone (Japanese).
+
+- Who it's for: anyone who regularly messages the same set of people from an iPhone, iPad or Mac — teams, clubs, classes and parents, church or community groups, family.
+- How sending works: if any phone number is selected, everyone goes into one iMessage (a group conversation, so replies go to everyone). If only email addresses are selected, you choose iMessage or Mail, and each address can be set to To, Cc or Bcc (use Bcc to email everyone without showing the other addresses).
+- Key features: pick from Contacts with an A–Z index; search by name, number or email (Chinese names also by pinyin or initials); groups saved automatically with no duplicates; rename groups and add or remove people; email groups remember iMessage or Mail as their default; share a group with someone by Messages, Mail or AirDrop (they open it in SendEveryone and get the same group); split view on iPad, iPhone Duo and Mac.
+- Privacy: no account, no ads, no tracking, the developer collects no data. Groups sync across the user's own devices through their own iCloud.
+- Price: free.
+- Platforms: iPhone and iPad (iOS / iPadOS 26 or later); Macs with Apple silicon (iPad app). Languages: English, Simplified Chinese, Traditional Chinese, Japanese.
+- App Store: https://apps.apple.com/app/id1014864662
+
+### Pages
+- [SendEveryone support page (English, 简体中文, 繁體中文, 日本語)](https://willwangzz.github.io/app-pages/sendeveryone/)
+- [Privacy policy](https://willwangzz.github.io/app-pages/sendeveryone/privacy-policy.html)
 
 ## Wrist Brawl
 
