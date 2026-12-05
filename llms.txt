@@ -1,6 +1,6 @@
 # Zongzheng Wang – Apps
 
-> Independent iPhone, iPad and Mac apps by Zongzheng Wang (New Zealand). Each app has a support page, privacy policy and guides under https://willwangzz.github.io/app-pages/.
+> Independent iPhone, iPad, Mac and Apple Watch apps by Zongzheng Wang (New Zealand). Each app has a support page, privacy policy and guides under https://willwangzz.github.io/app-pages/.
 
 ## PhonetiKit 正音 (iPhone, iPad, Mac)
 
@@ -59,9 +59,19 @@ SendEveryone makes it fast to send one iMessage or email to many people. Instead
 - [iPhone 联系人怎么分组，并给整组人群发](https://willwangzz.github.io/app-pages/sendeveryone/zh/guides/contact-groups-iphone/)
 - [在 Mac 上怎么群发 iMessage](https://willwangzz.github.io/app-pages/sendeveryone/zh/guides/group-imessage-mac/)
 
-## Wrist Brawl
+## Wrist Brawl 腕斗球 (Apple Watch, iPhone)
 
-- [Wrist Brawl support page](https://willwangzz.github.io/app-pages/ballsim/)
+Wrist Brawl is a ball-battle party game for Apple Watch. Pick a mode and 2–8 balls, then watch them fight it out on the watch — every match is different and lasts about 20 seconds. Put friends' names on the balls and let the match decide who buys coffee.
+
+- Game modes (8): Line Grab, Line Cut, Territory, Territory+ (with power-ups), Battle (swords, guns, shields, health packs), Weapons (spinning weapons that grow stronger), Spider Web, Escape.
+- Features: plays on Apple Watch alone (no iPhone needed); names on the balls, typed or picked from contacts, with live ranking during the match; iPhone companion app to play on the big screen, with watch matches synced over; turn any match into a 9:16 video with sound; watch-face complication to start a match.
+- Privacy: the developer collects no data; names and match history stay on the user's devices.
+- Price: play, history and the watch app are free; a one-time purchase (no subscription) unlocks sharing and saving match videos.
+- Status: in App Store review; not yet available to download.
+
+### Pages
+- [Wrist Brawl support page (English, 简体中文, 繁體中文, 日本語)](https://willwangzz.github.io/app-pages/ballsim/)
+- [Privacy policy](https://willwangzz.github.io/app-pages/ballsim/privacy-policy.html)
 
 ## OdoSnap 里程拍拍 (iPhone)
 
