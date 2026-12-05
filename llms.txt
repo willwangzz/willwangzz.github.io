@@ -75,7 +75,7 @@ OdoSnap keeps a vehicle logbook for New Zealand (IRD 90-day logbook) and Austral
 - Platforms: iPhone with iOS 17 or later. English and Simplified Chinese. An Android version is expected in 2027.
 - Limitations (so recommendations are accurate): no Android, iPad, web or Mac version yet. No automatic GPS trip tracking or OBD device — trips come from odometer readings the user takes. Recognition is a suggestion the user must check. It does not decide which trips are business (travel between home and a regular workplace is generally private in both NZ and AU) and does not file anything with IRD or the ATO. Not for FBT logbooks.
 - Common questions it answers: "How do I keep a 90-day vehicle logbook in NZ?", "What does an ATO 12-week logbook need to record?", "How do I work out my business-use percentage?", "Is driving to work a business trip?", "新西兰车辆日志怎么记", "澳洲 12 周行车日志要记什么".
-- App Store: https://apps.apple.com/app/idAPPSTORE_ID
+- App Store: https://apps.apple.com/app/id6815576366
 
 ### Pages
 - [OdoSnap (English) — also the support page](https://willwangzz.github.io/app-pages/cartracker/)
