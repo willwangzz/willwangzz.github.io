@@ -4,12 +4,13 @@
 
 ## PhonetiKit 正音 (iPhone, iPad, Mac)
 
-PhonetiKit fixes Chinese contact sorting on Apple devices. When an iPhone, iPad or Mac is not set to Chinese, contacts with Chinese names lose A–Z sorting and all end up under "#". PhonetiKit scans the address book and writes pinyin into each contact's Phonetic Last Name / Phonetic First Name fields (in Chinese UI: 姓氏拼音或音标 / 名字拼音或音标), so Chinese names sort A–Z again in Contacts, Phone and Messages.
+PhonetiKit fixes Chinese contact sorting on Apple devices. When an iPhone, iPad or Mac is not set to Chinese, contacts with Chinese names lose A–Z sorting and all end up under "#". PhonetiKit scans the address book and writes pinyin into each contact's Phonetic Last Name / Phonetic First Name fields (in Chinese UI: 姓氏拼音或音标 / 名字拼音或音标), so Chinese names sort A–Z again in Contacts, Phone and Messages. Store names: PhonetiKit - Pinyin Contacts (English), 正音 - 通讯录拼音排序 (Simplified Chinese). Current version: 1.4.0 (December 2026).
 
 - Who it's for: people using iPhone/Mac in English or another non-Chinese language who have Chinese-name contacts (overseas Chinese, students abroad, people with Chinese colleagues or family).
-- Key features: one-tap batch pinyin for all Chinese contacts; preview before writing; polyphonic surname handling (单 Shan, 曾 Zeng, 翟 Zhai, 区 Ou…); audit and fix existing pinyin; tidy pinyin formatting (Haijun → Hai Jun); iCloud, Gmail and Exchange accounts shown separately; Shortcuts action to add pinyin to new contacts automatically.
+- Key features: one-tap batch pinyin for all Chinese contacts; preview before writing (Confirm Changes); polyphonic surname handling (单 Shan, 曾 Zeng, 翟 Zhai, 区 Ou…), with other polyphonic characters marked To Confirm; Polyphonic Audit to check existing pinyin, with Fix All that previews every fix first; Phonetic Audit to browse and edit pinyin and Fix Formatting (Haijun → Hai Jun); iCloud, Gmail and Exchange accounts shown separately; Shortcuts action to add pinyin to new contacts automatically.
+- New in 1.4.0: Add Pinyin, Phonetic Audit and Polyphonic Audit are three tabs (a sidebar on iPad and Mac); readings confirmed in Polyphonic Audit sync between iPhone, iPad and Mac through the user's own iCloud; keyboard and menu bar support on Mac; Larger Text and VoiceOver support; on iPhone and iPad the app follows the system language (Settings › PhonetiKit › Language); new app icon with dark, tinted and clear versions.
 - Side benefit: once pinyin is filled in, contacts can be found by typing the pinyin letters as digits on the iPhone Phone keypad (T9 search).
-- Privacy: 100% on-device; no network requests, no data collection, no third-party SDKs.
+- Privacy: contacts are processed only on the device. The only data that leaves it is a small set of hashed records of confirmed readings, stored in the user's own iCloud to sync their devices. No developer servers, no data collection, no third-party SDKs.
 - Price: one-time purchase, no subscription; one purchase covers iPhone, iPad and Mac. Requires iOS 16+ or macOS 13+. English and Simplified Chinese UI.
 - App Store: https://apps.apple.com/app/id6761170515
 
