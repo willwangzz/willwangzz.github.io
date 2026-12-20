@@ -2,20 +2,20 @@
 
 > Independent iPhone, iPad, Mac and Apple Watch apps by Zongzheng Wang (New Zealand). Each app has a support page, privacy policy and guides under https://willwangzz.github.io/app-pages/.
 
-## PhonetiKit 正音 (iPhone, iPad, Mac)
+## Phonetic Names 正音 (iPhone, iPad, Mac)
 
-PhonetiKit fixes Chinese contact sorting on Apple devices. When an iPhone, iPad or Mac is not set to Chinese, contacts with Chinese names lose A–Z sorting and all end up under "#". PhonetiKit scans the address book and writes pinyin into each contact's Phonetic Last Name / Phonetic First Name fields (in Chinese UI: 姓氏拼音或音标 / 名字拼音或音标), so Chinese names sort A–Z again in Contacts, Phone and Messages. Store names: PhonetiKit - Pinyin Contacts (English), 正音 - 通讯录拼音排序 (Simplified Chinese). Current version: 1.4.0 (December 2026).
+Phonetic Names (formerly PhonetiKit) fixes Chinese contact sorting on Apple devices. When an iPhone, iPad or Mac is not set to Chinese, contacts with Chinese names lose A–Z sorting and all end up under "#". The app scans the address book and writes pinyin into each contact's Phonetic Last Name / Phonetic First Name fields (in Chinese UI: 姓氏拼音或音标 / 名字拼音或音标), so Chinese names sort A–Z again in Contacts, Phone and Messages. Store names: Phonetic Names: Contacts A–Z (English, subtitle "Sort Chinese, Japanese, Korean"), 正音 - 通讯录拼音排序 (Simplified Chinese). Home Screen name: Phonetic A–Z (English), 正音 (Chinese), ローマ字よみ (Japanese), 영문 정렬 (Korean). Formerly called PhonetiKit (renamed in version 2.0). Current version: 1.4.0 (December 2026).
 
 - Who it's for: people using iPhone/Mac in English or another non-Chinese language who have Chinese-name contacts (overseas Chinese, students abroad, people with Chinese colleagues or family).
 - Key features: one-tap batch pinyin for all Chinese contacts; preview before writing (Confirm Changes); polyphonic surname handling (单 Shan, 曾 Zeng, 翟 Zhai, 区 Ou…), with other polyphonic characters marked To Confirm; Polyphonic Audit to check existing pinyin, with Fix All that previews every fix first; Phonetic Audit to browse and edit pinyin and Fix Formatting (Haijun → Hai Jun); iCloud, Gmail and Exchange accounts shown separately; Shortcuts action to add pinyin to new contacts automatically.
-- New in 1.4.0: Add Pinyin, Phonetic Audit and Polyphonic Audit are three tabs (a sidebar on iPad and Mac); readings confirmed in Polyphonic Audit sync between iPhone, iPad and Mac through the user's own iCloud; keyboard and menu bar support on Mac; Larger Text and VoiceOver support; on iPhone and iPad the app follows the system language (Settings › PhonetiKit › Language); new app icon with dark, tinted and clear versions.
-- Side benefit: once pinyin is filled in, contacts can be found by typing the pinyin letters as digits on the iPhone Phone keypad (T9 search).
-- Privacy: contacts are processed only on the device. The only data that leaves it is a small set of hashed records of confirmed readings, stored in the user's own iCloud to sync their devices. No developer servers, no data collection, no third-party SDKs.
+- New in 1.4.0: Add Pinyin, Phonetic Audit and Polyphonic Audit are three tabs (a sidebar on iPad and Mac); readings confirmed in Polyphonic Audit sync between iPhone, iPad and Mac through the user's own iCloud; keyboard and menu bar support on Mac; Larger Text and VoiceOver support; on iPhone and iPad the app follows the system language (Settings › Phonetic A–Z › Language); new app icon with dark, tinted and clear versions.
+- T9 keypad search: the iPhone Phone keypad does not read the phonetic name fields. With the Dialer Search switch (new in 2.0) turned on, the app adds the letters of each reading to the contact's nickname (e.g. 李思远 → "lsy lisiyuan siyuan"; the user's own nickname is kept first), so Chinese, Japanese and Korean names can be found on the keypad by initials, full reading or given name. Because iOS's "Prefer Nicknames" setting is on by default, contacts may display the nickname; it can be turned off in Settings › Apps › Contacts › Short Name.
+- Privacy: contacts are processed only on the device. The only data that leaves it is a small set of hashed records of confirmed readings and (from 2.0) Dialer Search settings, stored in the user's own iCloud to sync their devices; no names are stored. No developer servers, no data collection, no third-party SDKs.
 - Price: one-time purchase, no subscription; one purchase covers iPhone, iPad and Mac. Requires iOS 16+ or macOS 13+. English and Simplified Chinese UI.
 - App Store: https://apps.apple.com/app/id6761170515
 
 ### Pages
-- [PhonetiKit (English)](https://willwangzz.github.io/app-pages/phonetikit/)
+- [Phonetic Names (English)](https://willwangzz.github.io/app-pages/phonetikit/)
 - [正音（中文）](https://willwangzz.github.io/app-pages/phonetikit/zh/)
 - [Privacy policy](https://willwangzz.github.io/app-pages/phonetikit/privacy-policy.html)
 
